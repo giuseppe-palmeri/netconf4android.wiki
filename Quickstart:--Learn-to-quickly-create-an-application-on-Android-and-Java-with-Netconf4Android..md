@@ -73,5 +73,7 @@ At this point, you will need to add the libraries to the project to use them:
 The development environment is ready now.
 
 
-| Step 1 - Video 1  |  Step 1 - Video 2  |
+Step 1 - Video 1: https://youtu.be/8uTzylpXzmk
+Step 1 - Video 2: https://youtu.be/igCGVY5lNPM
+
 	
