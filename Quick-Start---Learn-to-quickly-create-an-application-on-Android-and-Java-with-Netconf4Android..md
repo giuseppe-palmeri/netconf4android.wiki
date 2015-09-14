@@ -11,8 +11,10 @@ Our example, we plan to use a YUMA Server that has the ability to make this capa
 
 To learn how to install the server, please consult the appropriate documentation of the project and in particular, for this example, the following guides:
 
-##Yuma Installation Guide
-#Yuma Quickstart Guide
+Yuma Installation Guide
+
+Yuma Quickstart Guide
+
 The home directory of the YUMA Tools project is:
 
 http://www.netconfcentral.org
