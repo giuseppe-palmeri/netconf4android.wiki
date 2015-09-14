@@ -84,8 +84,9 @@ Data that are retrieved from the Toaster YANG module:
 toaster.yang
 http://netconfcentral.org/modulereport/toaster	
 
-<code>
+
     package com.vhosting.netconf.example;
+
     import com.vhosting.netconf.yuma.YANGCapability;
 
     public class Toaster {
@@ -116,6 +117,4 @@ http://netconfcentral.org/modulereport/toaster
         public static void main(String[] args) {
 
         }
-
     }
-</code>
