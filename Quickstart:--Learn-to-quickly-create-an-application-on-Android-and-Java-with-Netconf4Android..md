@@ -459,7 +459,7 @@ Now that all the elements necessary to manage the connection has been handled, w
         }
 
     }
-Step 6 - Video 1:
+Step 6 - Video 1: https://youtu.be/yELzp1iFOEE
 
 #Step 7: Load the Toaster YANG Module and Initialize It
 Now is the time to check if there is the Toaster YANG module on the server. If not, we ask to be loaded and make it available. Then proceed with its initialization.
@@ -706,9 +706,9 @@ If the Toaster YANG module is already present and the datastore of the capabilit
 
     }
 
-Step 7 - Video 1:
-Step 7 - Video 2:
-Step 7 - Video 3:
+Step 7 - Video 1: https://youtu.be/9EGwSlzO5U0
+Step 7 - Video 2: https://youtu.be/W7us9IcMrMQ
+Step 7 - Video 3: https://youtu.be/Cs0cROQITyQ
 
 #Step 8: Enable Notifications
 In this passage we see how to handle the notifications and how to ask for a subscription to receive notifications.
@@ -837,8 +837,8 @@ In this passage we see how to handle the notifications and how to ask for a subs
 
     }
 
-Step 8 - Video 1:
-Step 8 - Video 2:
+Step 8 - Video 1: https://youtu.be/1IXcrtceTXc
+Step 8 - Video 2: https://youtu.be/8FYfXPNI79Y
 	
 #Step 9: Make Toasts
 Our example ends by implementing everything you need to ask the server to make toast.
@@ -1052,7 +1052,8 @@ Our example ends by implementing everything you need to ask the server to make t
 
     }
 
-Step 9 - Video 1:
+Step 9 - Video 1: https://youtu.be/ye67QLCsFMQ
+
 
 #Step 10: Final Note
 The source code of our example can be downloaded here.
