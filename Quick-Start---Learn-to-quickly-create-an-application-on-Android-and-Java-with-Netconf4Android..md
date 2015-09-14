@@ -21,7 +21,7 @@ http://www.yumaworks.com/wp-content/themes/Yuma/images/pdf/yuma-quickstart-guide
 
 The home directory of the YUMA Tools project is:
 
-http://www.netconfcentral.org
+http://www.yumaworks.com/
 Once you have familiarized yourself with the server you can easily access the next step.
 
 Please note that for our example, for simplicity, the user with which you connect must have superuser privileges on the YUMA Server.
