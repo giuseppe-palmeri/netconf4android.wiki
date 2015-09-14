@@ -51,17 +51,17 @@ The libraries you need to include in your project are:
 Please, open Eclipse now and create a new project called 'Netconf Toaster':
 
 * File -> New -> Java Project
-* Insert this values into the form:
+* Insert this values into the form:<br>
     Project name: Netconf Toaster
 * Press the OK button.
 
 After creating the project, create the public class 'Toaster' as the entry point for the application:
 
 * File -> New -> Class
-* Insert this values into the form:
-    Package: com.vhosting.netconf.example (or a package of your choice)
-    Name: Toaster
-    Add the public static void main method.
+* Insert this values into the form:<br>
+    Package: com.vhosting.netconf.example (or a package of your choice)<br>
+    Name: Toaster<br>
+    Add the public static void main method.<br>
 * Press the OK button.
 
 At this point, you will need to add the libraries to the project to use them:
