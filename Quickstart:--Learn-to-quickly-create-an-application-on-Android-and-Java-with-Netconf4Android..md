@@ -118,3 +118,5 @@ http://netconfcentral.org/modulereport/toaster
 
         }
     }
+
+Step 2 - Video 1: https://youtu.be/atnvbsQi8B0
