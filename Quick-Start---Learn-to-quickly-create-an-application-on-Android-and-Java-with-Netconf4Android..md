@@ -7,13 +7,16 @@ http://netconfcentral.org/ns/toaster
 All the features that make the capability to control a toaster is described through the following YANG module:
 
 toaster.yang
+
 Our example, we plan to use a YUMA Server that has the ability to make this capability available in a dynamic way through the LOAD Operation.
 
 To learn how to install the server, please consult the appropriate documentation of the project and in particular, for this example, the following guides:
 
-Yuma Installation Guide
+###Yuma Installation Guide:
+http://www.yumaworks.com/wp-content/themes/Yuma/images/pdf/yuma-installation-guide.pdf
 
-Yuma Quickstart Guide
+###Yuma Quickstart Guide:
+http://www.yumaworks.com/wp-content/themes/Yuma/images/pdf/yuma-quickstart-guide.pdf
 
 The home directory of the YUMA Tools project is:
 
