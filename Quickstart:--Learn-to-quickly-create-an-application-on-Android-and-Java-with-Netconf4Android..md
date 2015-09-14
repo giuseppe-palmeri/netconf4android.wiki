@@ -121,22 +121,22 @@ http://netconfcentral.org/modulereport/toaster
 
 Step 2 - Video 1: https://youtu.be/atnvbsQi8B0
 
-Step 3: Connect to the Server
+#Step 3: Connect to the Server
 
 After declaring the Toaster Capability, as essential, we set the SSH-2 connection to the NETCONF server.
 
-package com.vhosting.netconf.example;
+    package com.vhosting.netconf.example;
 
-import java.net.InetSocketAddress;
+    import java.net.InetSocketAddress;
 
-import com.vhosting.netconf.frame.RpcHandler;
-import com.vhosting.netconf.transport.NetconfCatcherListener;
-import com.vhosting.netconf.transport.NetconfTransportEvent;
-import com.vhosting.netconf.transport.ssh.NetconfSshCather;
-import com.vhosting.netconf.transport.ssh.SshAuthInfo;
-import com.vhosting.netconf.yuma.YANGCapability;
+    import com.vhosting.netconf.frame.RpcHandler;
+    import com.vhosting.netconf.transport.NetconfCatcherListener;
+    import com.vhosting.netconf.transport.NetconfTransportEvent;
+    import com.vhosting.netconf.transport.ssh.NetconfSshCather;
+    import com.vhosting.netconf.transport.ssh.SshAuthInfo;
+    import com.vhosting.netconf.yuma.YANGCapability;
 
-public class Toaster {
+    public class Toaster {
 
         
         
@@ -214,7 +214,7 @@ public class Toaster {
                 
         }
 
-}
+    }
 
 Step 3 - Video 1: https://youtu.be/GSgx2RCAZbg
 
