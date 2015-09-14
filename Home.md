@@ -20,11 +20,15 @@ Here are some projects more or less advanced with the knowledge that you have to
 
 Yuma Tools http://www.netconfcentral.org - Network Configuration Tools
 pyang http://code.google.com/p/pyang - An extensible YANG validator and converter in python
+
 More information about the Netconf protocol can be found here:
 
 http://en.wikipedia.org/wiki/NETCONF
+
 http://datatracker.ietf.org/doc/search/?name=netconf&rfcs=on
+
 http://www.netconfcentral.org
+
 http://trac.tools.ietf.org/wg/netconf/trac/wiki
 
 #Quick Start
