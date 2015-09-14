@@ -218,3 +218,41 @@ After declaring the Toaster Capability, as essential, we set the SSH-2 connectio
 
 Step 3 - Video 1: https://youtu.be/GSgx2RCAZbg
 
+#Step 4: Enable the Log Stream
+Now we add some instructions that allow us to record the activity of the connection. This feature is likely to be essential for debugging. In our example we want to monitor all activity that affects both the protocol that the messages sent or received.
+
+    package com.vhosting.netconf.example;
+
+    ...
+    import com.vhosting.netconf.transport.NetconfCatcher;
+    import com.vhosting.netconf.transport.NetconfCatcher.LogLevel;
+    ...
+
+    public class Toaster {
+        
+        ...
+        
+        /**
+         * Toaster Entry Point.
+         */
+        public static void main(String[] args) {
+
+
+                // The log is enabled.
+                
+                // This level ensures that all server activity, 
+                // including the messages, are written to the log stream.
+                NetconfCatcher.enableLog(LogLevel.MESSAGES);
+                
+                
+                // The log stream is redirected to STDERR.
+                NetconfCatcher.setLogStream(System.err);
+
+                ...
+
+        }
+    }
+
+
+Step 4 - Video 1: https://youtu.be/5nHzhnGru0A
+
