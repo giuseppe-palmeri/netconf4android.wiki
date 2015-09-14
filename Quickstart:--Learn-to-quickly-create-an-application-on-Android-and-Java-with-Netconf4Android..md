@@ -83,3 +83,42 @@ Data that are retrieved from the Toaster YANG module:
 
 toaster.yang
 http://netconfcentral.org/modulereport/toaster	
+
+`
+package com.vhosting.netconf.example;
+
+import com.vhosting.netconf.yuma.YANGCapability;
+
+public class Toaster {
+
+        
+        
+        /*
+         * These data were obtained by consulting the YANG module: 
+         * 
+         *     toaster.yang
+         *
+         * A copy of the YANG module can be found at URL:
+         *
+         *     http://www.netconfcentral.org/modulereport/toaster
+         *
+         */
+        private YANGCapability toasterCap = 
+                new YANGCapability("http://netconfcentral.org/ns/toaster", 
+                                "http://netconfcentral.org/ns/toaster", 
+                                "toast", "toaster");
+        
+        
+        // Connection parameters
+        // ...
+        
+        
+        /**
+         * Toaster Entry Point.
+         */
+        public static void main(String[] args) {
+
+        }
+
+}
+`
