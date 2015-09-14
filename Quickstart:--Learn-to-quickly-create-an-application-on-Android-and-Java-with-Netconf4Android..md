@@ -31,3 +31,43 @@ Only a super user can dynamically load a module and initialize it.
 A better Android (and no Java) version of our example is Android Netconf Toaster.
 
 This is an Eclipse project that you can safely explore and from which to take ideas for your Android applications.
+
+
+#Step 1: Setup the Development Environment on Eclipse
+First you must download the netconf4Android-Binaries.zip archive of the last version of netconf4Android API at this URL:
+
+http://code.google.com/p/netconf4android/downloads/list
+You'll find in the archive the libraries to use. Unzip the archive to a location of your choice.
+
+Please read very carefully the README.txt and LICENSE.txt files.
+
+You will find them into the netconf4Android-Binaries directory.
+
+The libraries you need to include in your project are:
+
+* netconf4android.jar - The netconf4Android API
+* lib/ganymed-ssh2-build210/ganymed-ssh2-build210.jar - The Ganymed-SSH2 API to use the SSH-2 transport protocol.
+
+Please, open Eclipse now and create a new project called 'Netconf Toaster':
+
+* File -> New -> Java Project
+* Insert this values into the form:
+    Project name: Netconf Toaster
+* Press the OK button.
+
+After creating the project, create the public class 'Toaster' as the entry point for the application:
+
+* File -> New -> Class
+* Insert this values into the form:
+    Package: com.vhosting.netconf.example (or a package of your choice)
+    Name: Toaster
+    Add the public static void main method.
+* Press the OK button.
+
+At this point, you will need to add the libraries to the project to use them:
+
+* Project -> Properties -> Java Build Path -> Add External JARs...
+* Select the location of the netconf4android.jar library and repeat the action for the ganymed-ssh2-build210.jar library.
+* Press the OK button.
+
+The development environment is ready now.
