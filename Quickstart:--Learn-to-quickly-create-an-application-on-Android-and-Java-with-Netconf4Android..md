@@ -76,4 +76,10 @@ The development environment is ready now.
 Step 1 - Video 1: https://youtu.be/8uTzylpXzmk<br>
 Step 1 - Video 2: https://youtu.be/igCGVY5lNPM
 
-	
+#Step 2: Toaster Capability declaration
+The first step for our example is the definition of Toaster Capability to be used internally to the code.
+
+Data that are retrieved from the Toaster YANG module:
+
+toaster.yang
+http://netconfcentral.org/modulereport/toaster	
