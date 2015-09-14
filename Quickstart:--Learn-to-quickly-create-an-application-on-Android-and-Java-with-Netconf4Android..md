@@ -86,7 +86,6 @@ http://netconfcentral.org/modulereport/toaster
 
 <code>
     package com.vhosting.netconf.example;
-
     import com.vhosting.netconf.yuma.YANGCapability;
 
     public class Toaster {
