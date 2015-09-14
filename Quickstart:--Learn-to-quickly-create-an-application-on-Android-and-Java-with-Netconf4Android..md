@@ -85,11 +85,11 @@ toaster.yang
 http://netconfcentral.org/modulereport/toaster	
 
 <code>
-  package com.vhosting.netconf.example;
+    package com.vhosting.netconf.example;
 
-  import com.vhosting.netconf.yuma.YANGCapability;
+    import com.vhosting.netconf.yuma.YANGCapability;
 
-  public class Toaster {
+    public class Toaster {
       
         /*
          * These data were obtained by consulting the YANG module: 
@@ -118,5 +118,5 @@ http://netconfcentral.org/modulereport/toaster
 
         }
 
-  }
+    }
 </code>
