@@ -7,6 +7,7 @@ http://netconfcentral.org/ns/toaster
 All the features that make the capability to control a toaster is described through the following YANG module:
 
 toaster.yang
+http://netconfcentral.org/modulereport/toaster
 
 Our example, we plan to use a YUMA Server that has the ability to make this capability available in a dynamic way through the LOAD Operation.
 
